@@ -50,11 +50,16 @@ python raster_to_svg.py images/logo.png --filter-speckle 8 --color-precision 4 -
 
 ```text
 raster-to-svg/
+├── .cursor/skills/raster-to-svg/   # Cursor Agent Skill
 ├── images/          # input rasters (gitignored)
 ├── svg/             # generated SVGs (gitignored)
 ├── raster_to_svg.py
 └── requirements.txt
 ```
+
+## Cursor skill
+
+A Cursor Agent Skill ships with this repo at `.cursor/skills/raster-to-svg/SKILL.md`. It is also installed globally at `~/.cursor/skills/raster-to-svg/` for use across projects.
 
 ## Notes
 
